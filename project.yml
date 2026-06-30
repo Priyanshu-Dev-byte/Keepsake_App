@@ -1,0 +1,96 @@
+name: Keepsake
+options:
+  bundleIdPrefix: com.priyanshu
+  deploymentTarget:
+    iOS: "26.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+  defaultConfig: Debug
+  groupSortPosition: top
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    DEVELOPMENT_TEAM: 46U524YZNB
+    TARGETED_DEVICE_FAMILY: "1,2"
+    IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+    SWIFT_EMIT_LOC_STRINGS: "YES"
+
+configs:
+  Debug: debug
+  Release: release
+
+targets:
+  Keepsake:
+    type: application
+    platform: iOS
+    sources:
+      - path: Keepsake
+        excludes:
+          - "**/.DS_Store"
+          - "Resources/**"
+    resources:
+      - path: Keepsake/Resources
+        excludes:
+          - "**/.DS_Store"
+      - path: Keepsake/PrivacyInfo.xcprivacy
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.priyanshu.keepsake
+        INFOPLIST_FILE: Keepsake/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Keepsake/Keepsake.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: "NO"
+        PRODUCT_NAME: Keepsake
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_EMIT_LOC_STRINGS: "YES"
+        CODE_SIGN_STYLE: Automatic
+    entitlements:
+      path: Keepsake/Keepsake.entitlements
+    dependencies:
+      - target: KeepsakeWidget
+        embed: true
+
+  KeepsakeWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: KeepsakeWidget
+        excludes:
+          - "**/.DS_Store"
+      - path: Keepsake/Models/Capsule.swift
+      - path: Keepsake/Models/Memory.swift
+      - path: Keepsake/Models/CapsuleReminder.swift
+      - path: Keepsake/Models/Emotion.swift
+      - path: Keepsake/Models/MilestoneType.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.priyanshu.keepsake.widget
+        INFOPLIST_FILE: KeepsakeWidget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: KeepsakeWidget/KeepsakeWidget.entitlements
+        GENERATE_INFOPLIST_FILE: "NO"
+        PRODUCT_NAME: KeepsakeWidget
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_EMIT_LOC_STRINGS: "YES"
+        CODE_SIGN_STYLE: Automatic
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+    entitlements:
+      path: KeepsakeWidget/KeepsakeWidget.entitlements
+    dependencies:
+      - sdk: WidgetKit.framework
+      - sdk: SwiftUI.framework
+
+schemes:
+  Keepsake:
+    build:
+      targets:
+        Keepsake: all
+        KeepsakeWidget: all
+    run:
+      config: Debug
+    archive:
+      config: Release
