@@ -1,4 +1,4 @@
-name: Keepsake
+name: MemoryCapsule
 options:
   bundleIdPrefix: com.priyanshu
   deploymentTarget:
@@ -23,73 +23,73 @@ configs:
   Release: release
 
 targets:
-  Keepsake:
+  MemoryCapsule:
     type: application
     platform: iOS
     sources:
-      - path: Keepsake
+      - path: MemoryCapsule
         excludes:
           - "**/.DS_Store"
           - "Resources/**"
     resources:
-      - path: Keepsake/Resources
+      - path: MemoryCapsule/Resources
         excludes:
           - "**/.DS_Store"
-      - path: Keepsake/PrivacyInfo.xcprivacy
+      - path: MemoryCapsule/PrivacyInfo.xcprivacy
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.priyanshu.keepsake
-        INFOPLIST_FILE: Keepsake/Info.plist
-        CODE_SIGN_ENTITLEMENTS: Keepsake/Keepsake.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: com.priyanshu.memorycapsule
+        INFOPLIST_FILE: MemoryCapsule/Info.plist
+        CODE_SIGN_ENTITLEMENTS: MemoryCapsule/MemoryCapsule.entitlements
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: "NO"
-        PRODUCT_NAME: Keepsake
+        PRODUCT_NAME: MemoryCapsule
         MARKETING_VERSION: "1.0"
         CURRENT_PROJECT_VERSION: "1"
         SWIFT_EMIT_LOC_STRINGS: "YES"
         CODE_SIGN_STYLE: Automatic
     entitlements:
-      path: Keepsake/Keepsake.entitlements
+      path: MemoryCapsule/MemoryCapsule.entitlements
     dependencies:
-      - target: KeepsakeWidget
+      - target: MemoryCapsuleWidget
         embed: true
 
-  KeepsakeWidget:
+  MemoryCapsuleWidget:
     type: app-extension
     platform: iOS
     sources:
-      - path: KeepsakeWidget
+      - path: MemoryCapsuleWidget
         excludes:
           - "**/.DS_Store"
-      - path: Keepsake/Models/Capsule.swift
-      - path: Keepsake/Models/Memory.swift
-      - path: Keepsake/Models/CapsuleReminder.swift
-      - path: Keepsake/Models/Emotion.swift
-      - path: Keepsake/Models/MilestoneType.swift
+      - path: MemoryCapsule/Models/Capsule.swift
+      - path: MemoryCapsule/Models/Memory.swift
+      - path: MemoryCapsule/Models/CapsuleReminder.swift
+      - path: MemoryCapsule/Models/Emotion.swift
+      - path: MemoryCapsule/Models/MilestoneType.swift
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.priyanshu.keepsake.widget
-        INFOPLIST_FILE: KeepsakeWidget/Info.plist
-        CODE_SIGN_ENTITLEMENTS: KeepsakeWidget/KeepsakeWidget.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: com.priyanshu.memorycapsule.widget
+        INFOPLIST_FILE: MemoryCapsuleWidget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: MemoryCapsuleWidget/MemoryCapsuleWidget.entitlements
         GENERATE_INFOPLIST_FILE: "NO"
-        PRODUCT_NAME: KeepsakeWidget
+        PRODUCT_NAME: MemoryCapsuleWidget
         MARKETING_VERSION: "1.0"
         CURRENT_PROJECT_VERSION: "1"
         SWIFT_EMIT_LOC_STRINGS: "YES"
         CODE_SIGN_STYLE: Automatic
         LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
     entitlements:
-      path: KeepsakeWidget/KeepsakeWidget.entitlements
+      path: MemoryCapsuleWidget/MemoryCapsuleWidget.entitlements
     dependencies:
       - sdk: WidgetKit.framework
       - sdk: SwiftUI.framework
 
 schemes:
-  Keepsake:
+  MemoryCapsule:
     build:
       targets:
-        Keepsake: all
-        KeepsakeWidget: all
+        MemoryCapsule: all
+        MemoryCapsuleWidget: all
     run:
       config: Debug
     archive:

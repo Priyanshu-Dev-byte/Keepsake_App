@@ -8,16 +8,16 @@ import PackageDescription
 import AppleProductTypes
 
 let package = Package(
-    name: "Keepsake",
+    name: "Memory Capsule",
     platforms: [
         .iOS("26.0")
     ],
     products: [
         .iOSApplication(
-            name: "Keepsake",
+            name: "Memory Capsule",
             targets: ["AppModule"],
-            bundleIdentifier: "com.priyanshu.keepsake",
-            teamIdentifier: "46U524YZNB",
+            bundleIdentifier: "com.priyanshu.memorycapsule",
+            teamIdentifier: "73B8W4ZN6V",
             displayVersion: "1.0",
             bundleVersion: "1",
             appIcon: .asset("AppIcon"),
@@ -33,15 +33,15 @@ let package = Package(
                 .portraitUpsideDown(.when(deviceFamilies: [.pad]))
             ],
             capabilities: [
-                .photoLibrary(purposeString: "Keepsake needs access to your photo library to save generated memory cards."),
-                .microphone(purposeString: "Keepsake records voice notes to attach to your memories.")
+                .photoLibrary(purposeString: "MemoryCapsule needs access to your photo library to save generated memory cards."),
+                .microphone(purposeString: "MemoryCapsule records voice notes to attach to your memories.")
             ]
         )
     ],
     targets: [
         .executableTarget(
             name: "AppModule",
-            path: "Keepsake",
+            path: "MemoryCapsule",
             exclude: ["Resources/LaunchScreen.storyboard"]
         )
     ],

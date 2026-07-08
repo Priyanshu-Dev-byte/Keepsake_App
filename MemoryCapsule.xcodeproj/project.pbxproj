@@ -1,0 +1,765 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0052330F2887ED6CFDEBF349 /* ClusterLabelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DDF109A92643BBFDD378F1C /* ClusterLabelView.swift */; };
+		00D200014EE446B9A5275059 /* ExportConstellationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E429D6FCA06A4B41D836DA41 /* ExportConstellationView.swift */; };
+		01D43940A1DAD686CB567E3B /* Capsule.swift in Sources */ = {isa = PBXBuildFile; fileRef = A115FB1E6EC068CF47951184 /* Capsule.swift */; };
+		0CD84DB885626E3F12B5BCE7 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEC01187DB9026C01FA1C908 /* HomeView.swift */; };
+		0E60A4800C8D01A48AB60D80 /* StarNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCF146382D265DE927E6364C /* StarNode.swift */; };
+		121077162BD0B435EF6BF0AF /* ConstellationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1D117DD9C6C90295F8928C /* ConstellationViewModel.swift */; };
+		123A42D8183A651793FDF7C6 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C22F0C2099F499EC5686D82 /* SettingsView.swift */; };
+		147D10A006E5D1A045C61BBC /* CreateCapsuleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ED78581A1C9645288412B05 /* CreateCapsuleView.swift */; };
+		1481EF2C86224F971A5150D7 /* BackgroundStarsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB68331C6E20F2462D479716 /* BackgroundStarsView.swift */; };
+		18D05BE0363AEA30FEA84959 /* ConstellationThreadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A794D83A0B5C99761814269 /* ConstellationThreadsView.swift */; };
+		19D920EFC2FC9318721060A3 /* Capsule.swift in Sources */ = {isa = PBXBuildFile; fileRef = A115FB1E6EC068CF47951184 /* Capsule.swift */; };
+		1BC41875DC2AF33275BE84F2 /* CollageExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FBC75D0577F1F9E478E12F1 /* CollageExportView.swift */; };
+		1DCCF95822290DAE08CB366B /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 816EA1A4AE62791FD9739D59 /* WidgetKit.framework */; };
+		221495DE6D851CB18B9A52BE /* FeaturedMemorySelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D096F718F14265B2594F710 /* FeaturedMemorySelector.swift */; };
+		24283D29A6AE41137FE6A48E /* WrappingHStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B25DD7F34D069752C4CB5E5 /* WrappingHStack.swift */; };
+		289479D606F4A1CABCA77A2F /* CollageImageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C86C0E3FC0C13D92192AFE1 /* CollageImageRenderer.swift */; };
+		29074D2BF26984E708C7AF55 /* GridCollageLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30C64F80CF42BD44EE17985A /* GridCollageLayout.swift */; };
+		295F566F7B8DD669F8BDD147 /* MemoryCardSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 026482EA08925DF734B80552 /* MemoryCardSheetView.swift */; };
+		2D0D18583A69B90DFCA308E0 /* MemoryCapsuleWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 224FC86F96463A02612C12F5 /* MemoryCapsuleWidget.swift */; };
+		2EBF651779B72238BB579FBE /* ConstellationGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899041C9323353B795EF65F8 /* ConstellationGalleryView.swift */; };
+		2F8B15C471C7A03C8E13F1A2 /* StarThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C38F36CFAC5DD3DD93E9E80C /* StarThumbnailView.swift */; };
+		2FB9FEC1BA589D67720D00FD /* EmotionInsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 037A3733797F18739CFDE785 /* EmotionInsightsView.swift */; };
+		33B97F4449B5AC917EEB0A0D /* Emotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91AAC00EA02A381D21FB559B /* Emotion.swift */; };
+		3635C4879275E7D73865EC8F /* Emotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91AAC00EA02A381D21FB559B /* Emotion.swift */; };
+		3983E48BA82DABA5F890F691 /* OpenCapsuleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5422D0C30B7DE774CBB02C16 /* OpenCapsuleView.swift */; };
+		3B0D92878FD5B5A1B9269C0D /* MilestoneType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 615DDA023F44A05BAA37AF23 /* MilestoneType.swift */; };
+		3C9D5455BE6D8FA997A93502 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00D29C15C33A95CE3B66381 /* AboutView.swift */; };
+		49E4F5894975C3C48A2A36E8 /* MemoryCapsuleWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 620E29DC48F0F1BD54A48BCE /* MemoryCapsuleWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4B88981C83AE3F9595CED644 /* CapsuleReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FCE00CC84555119C280E4F4 /* CapsuleReminder.swift */; };
+		4DC910D2C6126F2B39249FC2 /* StarLayoutEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3949870F2792F2808206F76D /* StarLayoutEngine.swift */; };
+		527B7AF61EFBDBECBDF157F7 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9145B634AE26FA2CA1FDDFC5 /* SwiftUI.framework */; };
+		5A508817D84FEBBFCD7E675E /* StarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5BD3C27F13E71DFD053B629 /* StarView.swift */; };
+		60761C65382E715FCE2FAF3E /* PrivacyLockManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 689B48F2208B08674E6149ED /* PrivacyLockManager.swift */; };
+		60E252C9819196E31F64B84C /* MemoryCollageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFF66129705E65960FB6CB1B /* MemoryCollageView.swift */; };
+		63C453BEE1F928C6D80EE306 /* CapsuleReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FCE00CC84555119C280E4F4 /* CapsuleReminder.swift */; };
+		658EBED29AEA34942630AF1F /* MemoryCardGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56B9EAE4E1D8A66725EDD82E /* MemoryCardGenerator.swift */; };
+		66FFF3F2ABB15785484E7D0A /* AppIconView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34962B59D27114705D3742D6 /* AppIconView.swift */; };
+		6F23F7C01D431FDB6DD28D15 /* ThreadsCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43668BE17CBB8291F095801F /* ThreadsCanvasView.swift */; };
+		72F3271A75D7A294E08B3D99 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC3C085F6920D055C7FE3AC6 /* ContentView.swift */; };
+		75E0F43EEE256C1281E49C7D /* GlassPill.swift in Sources */ = {isa = PBXBuildFile; fileRef = D74BB96A880CF2484C9B7FB8 /* GlassPill.swift */; };
+		7D67E63CA4DBEFBEE23267E0 /* EmotionLegendView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A9CC69F3FF90DA17D1260D2 /* EmotionLegendView.swift */; };
+		86118BD4A18783D20B8450F0 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E98F64BEF769B6E8F36741A /* OnboardingView.swift */; };
+		90841A683D30A359A88A275F /* StarTooltipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2A54C1BFBA8F43ADF8BCD5F /* StarTooltipView.swift */; };
+		90FF9E1D592536605DC67ABA /* CardPreviewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75033E7BA5642519E307C3E4 /* CardPreviewSheet.swift */; };
+		9477156374EA020A51F6573F /* CapsuleDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 717F45F32A874C7BD34591FE /* CapsuleDetailView.swift */; };
+		9C71A2FA272A84796F2C530F /* EmotionFocusCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F33D661E20D816FD771A756E /* EmotionFocusCardView.swift */; };
+		9D050A234164CEB8BD618A3B /* ConstellationCollageLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221C7D461F645ED33388D7CF /* ConstellationCollageLayout.swift */; };
+		A43B418E22014612FEFA580B /* ConstellationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9244B43A088559CCD135C30 /* ConstellationView.swift */; };
+		A86BA29D1B23703A141EC231 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C44B90CD93FE107D28ECAFAE /* PrivacyInfo.xcprivacy */; };
+		A8782FE65851B3E328C7B5C6 /* SealAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66FE204427305AEFA35A4DF7 /* SealAnimationView.swift */; };
+		A96450FAC01F26896482040D /* Memory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A9B6CAF123246EA58A62B3 /* Memory.swift */; };
+		AF146B4B6DF01F5D45E398B7 /* MilestoneType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 615DDA023F44A05BAA37AF23 /* MilestoneType.swift */; };
+		B0840F7048E50DF8635542A9 /* PhotoGridCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9F791E89C208FC472F8A3C6 /* PhotoGridCardView.swift */; };
+		B126B93AFEB857A997DCCAB7 /* CapsuleCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 141A97A537F31902CEC662CD /* CapsuleCard.swift */; };
+		B3E2D5098F8CCC419EDA2412 /* RemindersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DBE6B50B824B6437B51467A /* RemindersView.swift */; };
+		B5083409A6EA62B766A5A760 /* CollageCardConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48B2C0CA0BAB0C01A70CBFD8 /* CollageCardConfiguration.swift */; };
+		B6D4500DB4E8ECFCE0096FD2 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BDE52E05A94745B306B4172 /* NotificationManager.swift */; };
+		B72227BE04385C1A42348381 /* Memory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A9B6CAF123246EA58A62B3 /* Memory.swift */; };
+		BC704A185B12183F2A9B7FF0 /* MemoryCapsuleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78A3677FC5B2787A3794B1CB /* MemoryCapsuleApp.swift */; };
+		BF963A6BBB1058E27829325A /* AddReminderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 637974D1A0AAE589B24D988C /* AddReminderView.swift */; };
+		C88C5CC3DEFDA58BB04A173E /* AddMemoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8954505A98C424C67B214B0B /* AddMemoryView.swift */; };
+		CBFC79EF582AA3AFE47B76F5 /* ConstellationCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FA22AD78133963E97D92773 /* ConstellationCardView.swift */; };
+		CFC736E3FF1C7D9626971EEB /* CardFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBB852FD99ED2CEAA1A1CC6B /* CardFormat.swift */; };
+		DCBA7CA1ABD957E557663129 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6D53E933101949E862D737E /* HapticManager.swift */; };
+		EB5DAA6F4D9AFAFF147E9167 /* CardStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 519C27DB476FC4D4ECEBC16A /* CardStyle.swift */; };
+		FA24994F615D38CF53609501 /* MemoryCluster.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD97E36D9947F768450EB7ED /* MemoryCluster.swift */; };
+		FBC73144D11DF5F7713D7CC6 /* EmotionPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8079FCF16E7097FE433D4AE6 /* EmotionPicker.swift */; };
+		FC3B57E23EDFA6AA8DB05490 /* CapsuleTransferPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBF01668484007D9CA283166 /* CapsuleTransferPayload.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		564B2A836A364FA90BFD0EE5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 234FB9EC5CAD42C835BDCB4D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 51DB8DA3B14C22203178D55B;
+			remoteInfo = MemoryCapsuleWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1DB87AE7A613CDCA865D5F33 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				49E4F5894975C3C48A2A36E8 /* MemoryCapsuleWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		026482EA08925DF734B80552 /* MemoryCardSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryCardSheetView.swift; sourceTree = "<group>"; };
+		0294E28A05158C5ECB902B66 /* MemoryCapsuleWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MemoryCapsuleWidget.entitlements; sourceTree = "<group>"; };
+		02A9B6CAF123246EA58A62B3 /* Memory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Memory.swift; sourceTree = "<group>"; };
+		037A3733797F18739CFDE785 /* EmotionInsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmotionInsightsView.swift; sourceTree = "<group>"; };
+		141A97A537F31902CEC662CD /* CapsuleCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapsuleCard.swift; sourceTree = "<group>"; };
+		1A794D83A0B5C99761814269 /* ConstellationThreadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationThreadsView.swift; sourceTree = "<group>"; };
+		221C7D461F645ED33388D7CF /* ConstellationCollageLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationCollageLayout.swift; sourceTree = "<group>"; };
+		224FC86F96463A02612C12F5 /* MemoryCapsuleWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryCapsuleWidget.swift; sourceTree = "<group>"; };
+		2B25DD7F34D069752C4CB5E5 /* WrappingHStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WrappingHStack.swift; sourceTree = "<group>"; };
+		2C22F0C2099F499EC5686D82 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2DBE6B50B824B6437B51467A /* RemindersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemindersView.swift; sourceTree = "<group>"; };
+		30C64F80CF42BD44EE17985A /* GridCollageLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridCollageLayout.swift; sourceTree = "<group>"; };
+		34962B59D27114705D3742D6 /* AppIconView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconView.swift; sourceTree = "<group>"; };
+		3949870F2792F2808206F76D /* StarLayoutEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarLayoutEngine.swift; sourceTree = "<group>"; };
+		3FA22AD78133963E97D92773 /* ConstellationCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationCardView.swift; sourceTree = "<group>"; };
+		43668BE17CBB8291F095801F /* ThreadsCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreadsCanvasView.swift; sourceTree = "<group>"; };
+		48B2C0CA0BAB0C01A70CBFD8 /* CollageCardConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollageCardConfiguration.swift; sourceTree = "<group>"; };
+		4ED78581A1C9645288412B05 /* CreateCapsuleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateCapsuleView.swift; sourceTree = "<group>"; };
+		4FCE00CC84555119C280E4F4 /* CapsuleReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapsuleReminder.swift; sourceTree = "<group>"; };
+		519C27DB476FC4D4ECEBC16A /* CardStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardStyle.swift; sourceTree = "<group>"; };
+		5422D0C30B7DE774CBB02C16 /* OpenCapsuleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenCapsuleView.swift; sourceTree = "<group>"; };
+		56B9EAE4E1D8A66725EDD82E /* MemoryCardGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryCardGenerator.swift; sourceTree = "<group>"; };
+		5DDF109A92643BBFDD378F1C /* ClusterLabelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClusterLabelView.swift; sourceTree = "<group>"; };
+		5FBC75D0577F1F9E478E12F1 /* CollageExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollageExportView.swift; sourceTree = "<group>"; };
+		615DDA023F44A05BAA37AF23 /* MilestoneType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MilestoneType.swift; sourceTree = "<group>"; };
+		620E29DC48F0F1BD54A48BCE /* MemoryCapsuleWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MemoryCapsuleWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		637974D1A0AAE589B24D988C /* AddReminderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddReminderView.swift; sourceTree = "<group>"; };
+		66FE204427305AEFA35A4DF7 /* SealAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealAnimationView.swift; sourceTree = "<group>"; };
+		689B48F2208B08674E6149ED /* PrivacyLockManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyLockManager.swift; sourceTree = "<group>"; };
+		6BDE52E05A94745B306B4172 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		717F45F32A874C7BD34591FE /* CapsuleDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapsuleDetailView.swift; sourceTree = "<group>"; };
+		75033E7BA5642519E307C3E4 /* CardPreviewSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardPreviewSheet.swift; sourceTree = "<group>"; };
+		788D68CD03DAAA369B5D2F43 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		78A3677FC5B2787A3794B1CB /* MemoryCapsuleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryCapsuleApp.swift; sourceTree = "<group>"; };
+		7A9CC69F3FF90DA17D1260D2 /* EmotionLegendView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmotionLegendView.swift; sourceTree = "<group>"; };
+		8079FCF16E7097FE433D4AE6 /* EmotionPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmotionPicker.swift; sourceTree = "<group>"; };
+		816EA1A4AE62791FD9739D59 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		8954505A98C424C67B214B0B /* AddMemoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMemoryView.swift; sourceTree = "<group>"; };
+		899041C9323353B795EF65F8 /* ConstellationGalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationGalleryView.swift; sourceTree = "<group>"; };
+		8C86C0E3FC0C13D92192AFE1 /* CollageImageRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollageImageRenderer.swift; sourceTree = "<group>"; };
+		8D096F718F14265B2594F710 /* FeaturedMemorySelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeaturedMemorySelector.swift; sourceTree = "<group>"; };
+		9145B634AE26FA2CA1FDDFC5 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		91AAC00EA02A381D21FB559B /* Emotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Emotion.swift; sourceTree = "<group>"; };
+		9E98F64BEF769B6E8F36741A /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		A115FB1E6EC068CF47951184 /* Capsule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Capsule.swift; sourceTree = "<group>"; };
+		AD97E36D9947F768450EB7ED /* MemoryCluster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryCluster.swift; sourceTree = "<group>"; };
+		B2A54C1BFBA8F43ADF8BCD5F /* StarTooltipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarTooltipView.swift; sourceTree = "<group>"; };
+		B9F791E89C208FC472F8A3C6 /* PhotoGridCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoGridCardView.swift; sourceTree = "<group>"; };
+		BA599FFC0C68860365658138 /* MemoryCapsule.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MemoryCapsule.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC3C085F6920D055C7FE3AC6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C38F36CFAC5DD3DD93E9E80C /* StarThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarThumbnailView.swift; sourceTree = "<group>"; };
+		C44B90CD93FE107D28ECAFAE /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		C6D53E933101949E862D737E /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		CCF146382D265DE927E6364C /* StarNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarNode.swift; sourceTree = "<group>"; };
+		CEE2B70934189501A317508D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D00D29C15C33A95CE3B66381 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		D707E6E4E4685964164CC5B8 /* MemoryCapsule.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MemoryCapsule.entitlements; sourceTree = "<group>"; };
+		D74BB96A880CF2484C9B7FB8 /* GlassPill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassPill.swift; sourceTree = "<group>"; };
+		DA1D117DD9C6C90295F8928C /* ConstellationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationViewModel.swift; sourceTree = "<group>"; };
+		DB68331C6E20F2462D479716 /* BackgroundStarsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundStarsView.swift; sourceTree = "<group>"; };
+		E429D6FCA06A4B41D836DA41 /* ExportConstellationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportConstellationView.swift; sourceTree = "<group>"; };
+		E9244B43A088559CCD135C30 /* ConstellationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationView.swift; sourceTree = "<group>"; };
+		EBF01668484007D9CA283166 /* CapsuleTransferPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapsuleTransferPayload.swift; sourceTree = "<group>"; };
+		EFF66129705E65960FB6CB1B /* MemoryCollageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryCollageView.swift; sourceTree = "<group>"; };
+		F33D661E20D816FD771A756E /* EmotionFocusCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmotionFocusCardView.swift; sourceTree = "<group>"; };
+		F5BD3C27F13E71DFD053B629 /* StarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarView.swift; sourceTree = "<group>"; };
+		FBB852FD99ED2CEAA1A1CC6B /* CardFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardFormat.swift; sourceTree = "<group>"; };
+		FEC01187DB9026C01FA1C908 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FF9E83A3B01BD7F5E14FCD37 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1DCCF95822290DAE08CB366B /* WidgetKit.framework in Frameworks */,
+				527B7AF61EFBDBECBDF157F7 /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0391C42A9A385D4B45501AF7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				26CD98025E1A5A4CAD4EA7CF /* Collage */,
+				D00D29C15C33A95CE3B66381 /* AboutView.swift */,
+				8954505A98C424C67B214B0B /* AddMemoryView.swift */,
+				637974D1A0AAE589B24D988C /* AddReminderView.swift */,
+				34962B59D27114705D3742D6 /* AppIconView.swift */,
+				717F45F32A874C7BD34591FE /* CapsuleDetailView.swift */,
+				75033E7BA5642519E307C3E4 /* CardPreviewSheet.swift */,
+				5DDF109A92643BBFDD378F1C /* ClusterLabelView.swift */,
+				3FA22AD78133963E97D92773 /* ConstellationCardView.swift */,
+				899041C9323353B795EF65F8 /* ConstellationGalleryView.swift */,
+				1A794D83A0B5C99761814269 /* ConstellationThreadsView.swift */,
+				E9244B43A088559CCD135C30 /* ConstellationView.swift */,
+				DA1D117DD9C6C90295F8928C /* ConstellationViewModel.swift */,
+				4ED78581A1C9645288412B05 /* CreateCapsuleView.swift */,
+				F33D661E20D816FD771A756E /* EmotionFocusCardView.swift */,
+				037A3733797F18739CFDE785 /* EmotionInsightsView.swift */,
+				E429D6FCA06A4B41D836DA41 /* ExportConstellationView.swift */,
+				FEC01187DB9026C01FA1C908 /* HomeView.swift */,
+				026482EA08925DF734B80552 /* MemoryCardSheetView.swift */,
+				9E98F64BEF769B6E8F36741A /* OnboardingView.swift */,
+				5422D0C30B7DE774CBB02C16 /* OpenCapsuleView.swift */,
+				B9F791E89C208FC472F8A3C6 /* PhotoGridCardView.swift */,
+				2DBE6B50B824B6437B51467A /* RemindersView.swift */,
+				66FE204427305AEFA35A4DF7 /* SealAnimationView.swift */,
+				2C22F0C2099F499EC5686D82 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		03B0034BECF5239C4307E058 = {
+			isa = PBXGroup;
+			children = (
+				05581C82067A74F19AEBAD82 /* MemoryCapsule */,
+				3269D5CB9BC4F3426DC37CC5 /* MemoryCapsuleWidget */,
+				64415C61BC333B3D01AAC2C5 /* Frameworks */,
+				E98F53CDBF775DF451783B0B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		05581C82067A74F19AEBAD82 /* MemoryCapsule */ = {
+			isa = PBXGroup;
+			children = (
+				4738B7C7F0E309FC72BE221B /* App */,
+				54339420965EB0356F2BAA80 /* Components */,
+				22B77D4BDCE279E3F7747D30 /* Models */,
+				7D74A62C0EAD673703650CB9 /* Utilities */,
+				0391C42A9A385D4B45501AF7 /* Views */,
+				CEE2B70934189501A317508D /* Info.plist */,
+				D707E6E4E4685964164CC5B8 /* MemoryCapsule.entitlements */,
+				C44B90CD93FE107D28ECAFAE /* PrivacyInfo.xcprivacy */,
+			);
+			path = MemoryCapsule;
+			sourceTree = "<group>";
+		};
+		22B77D4BDCE279E3F7747D30 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A115FB1E6EC068CF47951184 /* Capsule.swift */,
+				4FCE00CC84555119C280E4F4 /* CapsuleReminder.swift */,
+				EBF01668484007D9CA283166 /* CapsuleTransferPayload.swift */,
+				FBB852FD99ED2CEAA1A1CC6B /* CardFormat.swift */,
+				519C27DB476FC4D4ECEBC16A /* CardStyle.swift */,
+				48B2C0CA0BAB0C01A70CBFD8 /* CollageCardConfiguration.swift */,
+				91AAC00EA02A381D21FB559B /* Emotion.swift */,
+				02A9B6CAF123246EA58A62B3 /* Memory.swift */,
+				AD97E36D9947F768450EB7ED /* MemoryCluster.swift */,
+				615DDA023F44A05BAA37AF23 /* MilestoneType.swift */,
+				CCF146382D265DE927E6364C /* StarNode.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		26CD98025E1A5A4CAD4EA7CF /* Collage */ = {
+			isa = PBXGroup;
+			children = (
+				5FBC75D0577F1F9E478E12F1 /* CollageExportView.swift */,
+				221C7D461F645ED33388D7CF /* ConstellationCollageLayout.swift */,
+				30C64F80CF42BD44EE17985A /* GridCollageLayout.swift */,
+				EFF66129705E65960FB6CB1B /* MemoryCollageView.swift */,
+			);
+			path = Collage;
+			sourceTree = "<group>";
+		};
+		3269D5CB9BC4F3426DC37CC5 /* MemoryCapsuleWidget */ = {
+			isa = PBXGroup;
+			children = (
+				788D68CD03DAAA369B5D2F43 /* Info.plist */,
+				0294E28A05158C5ECB902B66 /* MemoryCapsuleWidget.entitlements */,
+				224FC86F96463A02612C12F5 /* MemoryCapsuleWidget.swift */,
+			);
+			path = MemoryCapsuleWidget;
+			sourceTree = "<group>";
+		};
+		4738B7C7F0E309FC72BE221B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BC3C085F6920D055C7FE3AC6 /* ContentView.swift */,
+				78A3677FC5B2787A3794B1CB /* MemoryCapsuleApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		54339420965EB0356F2BAA80 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				DB68331C6E20F2462D479716 /* BackgroundStarsView.swift */,
+				141A97A537F31902CEC662CD /* CapsuleCard.swift */,
+				7A9CC69F3FF90DA17D1260D2 /* EmotionLegendView.swift */,
+				8079FCF16E7097FE433D4AE6 /* EmotionPicker.swift */,
+				D74BB96A880CF2484C9B7FB8 /* GlassPill.swift */,
+				C38F36CFAC5DD3DD93E9E80C /* StarThumbnailView.swift */,
+				B2A54C1BFBA8F43ADF8BCD5F /* StarTooltipView.swift */,
+				F5BD3C27F13E71DFD053B629 /* StarView.swift */,
+				43668BE17CBB8291F095801F /* ThreadsCanvasView.swift */,
+				2B25DD7F34D069752C4CB5E5 /* WrappingHStack.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		64415C61BC333B3D01AAC2C5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9145B634AE26FA2CA1FDDFC5 /* SwiftUI.framework */,
+				816EA1A4AE62791FD9739D59 /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7D74A62C0EAD673703650CB9 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				8C86C0E3FC0C13D92192AFE1 /* CollageImageRenderer.swift */,
+				8D096F718F14265B2594F710 /* FeaturedMemorySelector.swift */,
+				C6D53E933101949E862D737E /* HapticManager.swift */,
+				56B9EAE4E1D8A66725EDD82E /* MemoryCardGenerator.swift */,
+				6BDE52E05A94745B306B4172 /* NotificationManager.swift */,
+				689B48F2208B08674E6149ED /* PrivacyLockManager.swift */,
+				3949870F2792F2808206F76D /* StarLayoutEngine.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		E98F53CDBF775DF451783B0B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BA599FFC0C68860365658138 /* MemoryCapsule.app */,
+				620E29DC48F0F1BD54A48BCE /* MemoryCapsuleWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		51DB8DA3B14C22203178D55B /* MemoryCapsuleWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA680EFE0B0917A12F29F25F /* Build configuration list for PBXNativeTarget "MemoryCapsuleWidget" */;
+			buildPhases = (
+				B44C61C39604580DEA57FDB6 /* Sources */,
+				FF9E83A3B01BD7F5E14FCD37 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MemoryCapsuleWidget;
+			packageProductDependencies = (
+			);
+			productName = MemoryCapsuleWidget;
+			productReference = 620E29DC48F0F1BD54A48BCE /* MemoryCapsuleWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FF148E82F41BA1D7EB5D5C9F /* MemoryCapsule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 34BA2D16555DDF1D026BBB8A /* Build configuration list for PBXNativeTarget "MemoryCapsule" */;
+			buildPhases = (
+				F27401B85256B7F1706D67E3 /* Sources */,
+				942EF44C2877C86B493D7053 /* Resources */,
+				1DB87AE7A613CDCA865D5F33 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BA614F866DF99918EF5AF4F2 /* PBXTargetDependency */,
+			);
+			name = MemoryCapsule;
+			packageProductDependencies = (
+			);
+			productName = MemoryCapsule;
+			productReference = BA599FFC0C68860365658138 /* MemoryCapsule.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		234FB9EC5CAD42C835BDCB4D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					51DB8DA3B14C22203178D55B = {
+						DevelopmentTeam = 46U524YZNB;
+						ProvisioningStyle = Automatic;
+					};
+					FF148E82F41BA1D7EB5D5C9F = {
+						DevelopmentTeam = 46U524YZNB;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 8C21078A4951572C78844C1B /* Build configuration list for PBXProject "MemoryCapsule" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 03B0034BECF5239C4307E058;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E98F53CDBF775DF451783B0B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FF148E82F41BA1D7EB5D5C9F /* MemoryCapsule */,
+				51DB8DA3B14C22203178D55B /* MemoryCapsuleWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		942EF44C2877C86B493D7053 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A86BA29D1B23703A141EC231 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B44C61C39604580DEA57FDB6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19D920EFC2FC9318721060A3 /* Capsule.swift in Sources */,
+				4B88981C83AE3F9595CED644 /* CapsuleReminder.swift in Sources */,
+				33B97F4449B5AC917EEB0A0D /* Emotion.swift in Sources */,
+				2D0D18583A69B90DFCA308E0 /* MemoryCapsuleWidget.swift in Sources */,
+				A96450FAC01F26896482040D /* Memory.swift in Sources */,
+				AF146B4B6DF01F5D45E398B7 /* MilestoneType.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F27401B85256B7F1706D67E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3C9D5455BE6D8FA997A93502 /* AboutView.swift in Sources */,
+				C88C5CC3DEFDA58BB04A173E /* AddMemoryView.swift in Sources */,
+				BF963A6BBB1058E27829325A /* AddReminderView.swift in Sources */,
+				66FFF3F2ABB15785484E7D0A /* AppIconView.swift in Sources */,
+				1481EF2C86224F971A5150D7 /* BackgroundStarsView.swift in Sources */,
+				01D43940A1DAD686CB567E3B /* Capsule.swift in Sources */,
+				B126B93AFEB857A997DCCAB7 /* CapsuleCard.swift in Sources */,
+				9477156374EA020A51F6573F /* CapsuleDetailView.swift in Sources */,
+				63C453BEE1F928C6D80EE306 /* CapsuleReminder.swift in Sources */,
+				FC3B57E23EDFA6AA8DB05490 /* CapsuleTransferPayload.swift in Sources */,
+				CFC736E3FF1C7D9626971EEB /* CardFormat.swift in Sources */,
+				90FF9E1D592536605DC67ABA /* CardPreviewSheet.swift in Sources */,
+				EB5DAA6F4D9AFAFF147E9167 /* CardStyle.swift in Sources */,
+				0052330F2887ED6CFDEBF349 /* ClusterLabelView.swift in Sources */,
+				B5083409A6EA62B766A5A760 /* CollageCardConfiguration.swift in Sources */,
+				1BC41875DC2AF33275BE84F2 /* CollageExportView.swift in Sources */,
+				289479D606F4A1CABCA77A2F /* CollageImageRenderer.swift in Sources */,
+				CBFC79EF582AA3AFE47B76F5 /* ConstellationCardView.swift in Sources */,
+				9D050A234164CEB8BD618A3B /* ConstellationCollageLayout.swift in Sources */,
+				2EBF651779B72238BB579FBE /* ConstellationGalleryView.swift in Sources */,
+				18D05BE0363AEA30FEA84959 /* ConstellationThreadsView.swift in Sources */,
+				A43B418E22014612FEFA580B /* ConstellationView.swift in Sources */,
+				121077162BD0B435EF6BF0AF /* ConstellationViewModel.swift in Sources */,
+				72F3271A75D7A294E08B3D99 /* ContentView.swift in Sources */,
+				147D10A006E5D1A045C61BBC /* CreateCapsuleView.swift in Sources */,
+				3635C4879275E7D73865EC8F /* Emotion.swift in Sources */,
+				9C71A2FA272A84796F2C530F /* EmotionFocusCardView.swift in Sources */,
+				2FB9FEC1BA589D67720D00FD /* EmotionInsightsView.swift in Sources */,
+				7D67E63CA4DBEFBEE23267E0 /* EmotionLegendView.swift in Sources */,
+				FBC73144D11DF5F7713D7CC6 /* EmotionPicker.swift in Sources */,
+				00D200014EE446B9A5275059 /* ExportConstellationView.swift in Sources */,
+				221495DE6D851CB18B9A52BE /* FeaturedMemorySelector.swift in Sources */,
+				75E0F43EEE256C1281E49C7D /* GlassPill.swift in Sources */,
+				29074D2BF26984E708C7AF55 /* GridCollageLayout.swift in Sources */,
+				DCBA7CA1ABD957E557663129 /* HapticManager.swift in Sources */,
+				0CD84DB885626E3F12B5BCE7 /* HomeView.swift in Sources */,
+				BC704A185B12183F2A9B7FF0 /* MemoryCapsuleApp.swift in Sources */,
+				B72227BE04385C1A42348381 /* Memory.swift in Sources */,
+				658EBED29AEA34942630AF1F /* MemoryCardGenerator.swift in Sources */,
+				295F566F7B8DD669F8BDD147 /* MemoryCardSheetView.swift in Sources */,
+				FA24994F615D38CF53609501 /* MemoryCluster.swift in Sources */,
+				60E252C9819196E31F64B84C /* MemoryCollageView.swift in Sources */,
+				3B0D92878FD5B5A1B9269C0D /* MilestoneType.swift in Sources */,
+				B6D4500DB4E8ECFCE0096FD2 /* NotificationManager.swift in Sources */,
+				86118BD4A18783D20B8450F0 /* OnboardingView.swift in Sources */,
+				3983E48BA82DABA5F890F691 /* OpenCapsuleView.swift in Sources */,
+				B0840F7048E50DF8635542A9 /* PhotoGridCardView.swift in Sources */,
+				60761C65382E715FCE2FAF3E /* PrivacyLockManager.swift in Sources */,
+				B3E2D5098F8CCC419EDA2412 /* RemindersView.swift in Sources */,
+				A8782FE65851B3E328C7B5C6 /* SealAnimationView.swift in Sources */,
+				123A42D8183A651793FDF7C6 /* SettingsView.swift in Sources */,
+				4DC910D2C6126F2B39249FC2 /* StarLayoutEngine.swift in Sources */,
+				0E60A4800C8D01A48AB60D80 /* StarNode.swift in Sources */,
+				2F8B15C471C7A03C8E13F1A2 /* StarThumbnailView.swift in Sources */,
+				90841A683D30A359A88A275F /* StarTooltipView.swift in Sources */,
+				5A508817D84FEBBFCD7E675E /* StarView.swift in Sources */,
+				6F23F7C01D431FDB6DD28D15 /* ThreadsCanvasView.swift in Sources */,
+				24283D29A6AE41137FE6A48E /* WrappingHStack.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BA614F866DF99918EF5AF4F2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 51DB8DA3B14C22203178D55B /* MemoryCapsuleWidget */;
+			targetProxy = 564B2A836A364FA90BFD0EE5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B3688E2151C9D1DC74D9D2D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 46U524YZNB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2E643514E896DC16472FABD1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MemoryCapsule/MemoryCapsule.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MemoryCapsule/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.priyanshu.memorycapsule;
+				PRODUCT_NAME = MemoryCapsule;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		672846ECB41688E871C929E0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MemoryCapsuleWidget/MemoryCapsuleWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MemoryCapsuleWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.priyanshu.memorycapsule.widget;
+				PRODUCT_NAME = MemoryCapsuleWidget;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9E22F57EBB4FB148E633AA53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MemoryCapsuleWidget/MemoryCapsuleWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MemoryCapsuleWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.priyanshu.memorycapsule.widget;
+				PRODUCT_NAME = MemoryCapsuleWidget;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DBCCD2468E7CE2B6BBBDA87B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MemoryCapsule/MemoryCapsule.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MemoryCapsule/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.priyanshu.memorycapsule;
+				PRODUCT_NAME = MemoryCapsule;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FD442CD772A25F41C12EF389 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 46U524YZNB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		34BA2D16555DDF1D026BBB8A /* Build configuration list for PBXNativeTarget "MemoryCapsule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E643514E896DC16472FABD1 /* Debug */,
+				DBCCD2468E7CE2B6BBBDA87B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8C21078A4951572C78844C1B /* Build configuration list for PBXProject "MemoryCapsule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD442CD772A25F41C12EF389 /* Debug */,
+				0B3688E2151C9D1DC74D9D2D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FA680EFE0B0917A12F29F25F /* Build configuration list for PBXNativeTarget "MemoryCapsuleWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				672846ECB41688E871C929E0 /* Debug */,
+				9E22F57EBB4FB148E633AA53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 234FB9EC5CAD42C835BDCB4D /* Project object */;
+}
